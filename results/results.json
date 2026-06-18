@@ -1,0 +1,1194 @@
+{
+  "approaches": [
+    "Opus 4.8 (advanced)",
+    "Haiku 4.5 (advanced)"
+  ],
+  "scenarios": [
+    {
+      "id": 1,
+      "intent": "Follow up after a sales meeting and propose next steps",
+      "tone": "professional and warm",
+      "key_facts": [
+        "We met on Tuesday to discuss the Acme analytics platform",
+        "The annual license is $48,000 with onboarding included",
+        "A 30-day free pilot is available for up to 10 users",
+        "Proposing a follow-up call on Thursday at 2pm EST"
+      ],
+      "reference_email": {
+        "subject": "Great connecting Tuesday \u2014 next steps on the analytics pilot",
+        "body": "Hi Daniel,\n\nThank you again for taking the time to meet on Tuesday to walk through the Acme analytics platform. I enjoyed learning more about your team's reporting goals.\n\nTo recap what we discussed: the annual license comes in at $48,000 with onboarding included, and we'd be glad to set you up with a 30-day free pilot for up to 10 users so your team can evaluate it hands-on before committing.\n\nWould Thursday at 2pm EST work for a quick follow-up call to map out the pilot? If another time suits you better, just let me know.\n\nLooking forward to it,\nSarah"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Following up on our Acme analytics conversation",
+          "body": "Hi there,\n\nThank you for taking the time to meet on Tuesday to discuss the Acme analytics platform. I enjoyed learning more about your goals, and I'm confident we can help.\n\nAs a quick recap, the annual license is $48,000 with onboarding included. If it's helpful to see the platform in action first, we also offer a 30-day free pilot for up to 10 users, which is a great low-risk way to experience the value firsthand.\n\nTo keep things moving, I'd love to set up a follow-up call on Thursday at 2pm EST to walk through any questions and discuss next steps. Just let me know if that time works for you, or suggest another that suits your schedule.\n\nLooking forward to continuing the conversation.\n\nWarm regards,\nThe Acme Team",
+          "reasoning": "The audience is a prospective client who recently sat through a sales meeting; they need a recap, the key commercial details, and a clear next step. Professional and warm means appreciative and personable without being overly casual. I'll open by thanking them for Tuesday's meeting on the Acme analytics platform, state the annual license price of $48,000 with onboarding included, mention the 30-day free pilot for up to 10 users as a low-risk option, then propose the Thursday 2pm EST call and invite confirmation. Greeting and warm sign-off bracket it.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "We met on Tuesday to discuss the Acme analytics platform",
+                  "covered": true,
+                  "justification": "Email says 'Thank you for taking the time to meet on Tuesday to discuss the Acme analytics platform.'"
+                },
+                {
+                  "fact": "The annual license is $48,000 with onboarding included",
+                  "covered": true,
+                  "justification": "Email states 'the annual license is $48,000 with onboarding included.'"
+                },
+                {
+                  "fact": "A 30-day free pilot is available for up to 10 users",
+                  "covered": true,
+                  "justification": "Email offers 'a 30-day free pilot for up to 10 users.'"
+                },
+                {
+                  "fact": "Proposing a follow-up call on Thursday at 2pm EST",
+                  "covered": true,
+                  "justification": "Email proposes 'a follow-up call on Thursday at 2pm EST.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 93.0,
+              "justification": "The email strikes an excellent balance between professionalism and warmth, using courteous, business-appropriate language ('Thank you for taking the time,' 'discuss next steps') alongside genuinely warm touches ('I enjoyed learning more,' 'I'd love to,' 'Warm regards'). The tone is consistently friendly yet polished throughout."
+            },
+            "conciseness_fluency": {
+              "score": 86.4,
+              "conciseness_subscore": 66.3,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 93.0,
+              "gen_words": 137,
+              "ref_words": 108,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, professional polish, and natural phrasing throughout, with only minor formulaic salesy language preventing a perfect score."
+            },
+            "composite": 93.1
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Following up on Acme analytics \u2014 pilot option and next steps",
+          "body": "Hi,\n\nThanks again for taking the time to meet on Tuesday. I enjoyed our conversation about your analytics needs, and I think the Acme platform could be a strong fit for your team.\n\nTo recap: the annual license is $48,000 and includes full onboarding, so you'd have support from day one. One thing many prospects find valuable is our 30-day free pilot, which lets up to 10 users explore the platform risk-free before committing. It's a great way to see the impact firsthand.\n\nI'd love to take the next step together. Would Thursday at 2pm EST work for a quick follow-up call? We can walk through the pilot details, answer any remaining questions, and move forward at whatever pace makes sense for you.\n\nLooking forward to hearing from you.\n\nBest regards,\n[Your Name]",
+          "reasoning": "Audience is a prospect I met with, so I need to reinforce the relationship and make moving forward feel natural and low-pressure. Professional and warm means courteous, genuine interest in their success, no hard sell. I'll open by referencing the Tuesday meeting to ground the conversation, weave in the platform name and pricing naturally when discussing value, mention the pilot as an accessible entry point, and propose the Thursday call as a concrete next step. Structure: greeting, brief recap with key details woven in, clear next-step proposal, warm closing.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "We met on Tuesday to discuss the Acme analytics platform",
+                  "covered": true,
+                  "justification": "Email says 'Thanks again for taking the time to meet on Tuesday' and references conversation about analytics needs and the Acme platform."
+                },
+                {
+                  "fact": "The annual license is $48,000 with onboarding included",
+                  "covered": true,
+                  "justification": "Email states 'the annual license is $48,000 and includes full onboarding.'"
+                },
+                {
+                  "fact": "A 30-day free pilot is available for up to 10 users",
+                  "covered": true,
+                  "justification": "Email mentions '30-day free pilot, which lets up to 10 users explore the platform risk-free.'"
+                },
+                {
+                  "fact": "Proposing a follow-up call on Thursday at 2pm EST",
+                  "covered": true,
+                  "justification": "Email asks 'Would Thursday at 2pm EST work for a quick follow-up call?'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 93.0,
+              "justification": "The email strikes an excellent balance between professionalism and warmth, using polished business language while incorporating genuinely personable touches like 'I enjoyed our conversation' and 'I'd love to take the next step together.' The phrasing 'at whatever pace makes sense for you' adds a considerate, warm tone without sacrificing formality."
+            },
+            "conciseness_fluency": {
+              "score": 85.7,
+              "conciseness_subscore": 60.7,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 140,
+              "ref_words": 108,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, varied sentence structure, and a polished professional tone throughout."
+            },
+            "composite": 92.9
+          }
+        }
+      }
+    },
+    {
+      "id": 2,
+      "intent": "Request detailed proposal information from a vendor",
+      "tone": "formal",
+      "key_facts": [
+        "Interested in the vendor's managed cloud backup service",
+        "Need pricing for 50TB of storage with daily backups",
+        "Require SOC 2 Type II compliance documentation",
+        "Decision deadline is end of the month"
+      ],
+      "reference_email": {
+        "subject": "Request for proposal: managed cloud backup (50TB)",
+        "body": "Dear Mr. Okafor,\n\nWe are evaluating providers for our managed cloud backup needs and would like to request a detailed proposal for your service.\n\nSpecifically, we would appreciate pricing for 50TB of storage with daily backups, along with your SOC 2 Type II compliance documentation, which is a requirement for our procurement process.\n\nAs our decision deadline is the end of this month, we would be grateful to receive the materials at your earliest convenience.\n\nThank you for your time and assistance.\n\nKind regards,\nPriya Menon\nProcurement, Northwind Ltd."
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Request for Proposal Details: Managed Cloud Backup Service",
+          "body": "Dear Sir or Madam,\n\nWe are evaluating providers for a managed cloud backup solution and are interested in learning more about your service.\n\nTo support our assessment, we would appreciate the following information:\n\n- Pricing for 50TB of storage with daily backups\n- SOC 2 Type II compliance documentation\n\nAs we intend to reach a decision by the end of the month, we would be grateful to receive these materials at your earliest convenience. Please do not hesitate to contact us should you require any further details.\n\nThank you for your time and assistance.\n\nSincerely,\nThe Procurement Team",
+          "reasoning": "The audience is a vendor's sales or account team who needs a clear, actionable request. A formal tone means precise, courteous language with no contractions or casual phrasing. I will open with a formal greeting, state our interest in the managed cloud backup service, then specify the three requirements (pricing for 50TB with daily backups, and SOC 2 Type II compliance documentation), and note the end-of-month decision deadline to convey urgency. I will close with a formal sign-off. All four facts are woven in naturally.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Interested in the vendor's managed cloud backup service",
+                  "covered": true,
+                  "justification": "Email states they are evaluating providers for a managed cloud backup solution and interested in learning more."
+                },
+                {
+                  "fact": "Need pricing for 50TB of storage with daily backups",
+                  "covered": true,
+                  "justification": "Explicitly requests pricing for 50TB of storage with daily backups."
+                },
+                {
+                  "fact": "Require SOC 2 Type II compliance documentation",
+                  "covered": true,
+                  "justification": "Explicitly requests SOC 2 Type II compliance documentation."
+                },
+                {
+                  "fact": "Decision deadline is end of the month",
+                  "covered": true,
+                  "justification": "States they intend to reach a decision by the end of the month."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 97.0,
+              "justification": "The email consistently employs formal conventions, including the salutation 'Dear Sir or Madam,' professional phrasing like 'at your earliest convenience' and 'should you require any further details,' and the closing 'Sincerely.' Word choice and structure maintain a polished, businesslike formality throughout."
+            },
+            "conciseness_fluency": {
+              "score": 98.0,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 96.0,
+              "gen_words": 96,
+              "ref_words": 89,
+              "fluency_justification": "The email is grammatically flawless with natural flow, clear structure, and polished professional phrasing throughout."
+            },
+            "composite": 98.3
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Managed Cloud Backup Service Proposal Request",
+          "body": "Dear [Vendor Name],\n\nWe are interested in learning more about your managed cloud backup service and would like to request a detailed proposal.\n\nPlease provide pricing information for 50TB of storage with daily backups configured to our specifications. Additionally, we require documentation of your SOC 2 Type II compliance certification to meet our internal security requirements.\n\nOur decision deadline is the end of this month, so we would appreciate receiving the proposal by that time to allow for proper review and evaluation.\n\nPlease let me know if you need any additional information from our end to prepare the proposal.\n\nThank you,\n[Your Name]",
+          "reasoning": "Audience is a vendor representative who needs a clear, specific request for information to prepare a proposal. Formal tone means professional, direct language without warmth or casual phrasing\u2014all business. I'll open with what service interests us, then list the three specific requirements (pricing specs, compliance docs, and timeline) in a logical order that flows naturally rather than as a bulleted list. Close with a professional sign-off. All four key facts are included.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Interested in the vendor's managed cloud backup service",
+                  "covered": true,
+                  "justification": "Email states they are interested in learning more about the managed cloud backup service."
+                },
+                {
+                  "fact": "Need pricing for 50TB of storage with daily backups",
+                  "covered": true,
+                  "justification": "Email requests pricing for 50TB of storage with daily backups."
+                },
+                {
+                  "fact": "Require SOC 2 Type II compliance documentation",
+                  "covered": true,
+                  "justification": "Email requires documentation of SOC 2 Type II compliance certification."
+                },
+                {
+                  "fact": "Decision deadline is end of the month",
+                  "covered": true,
+                  "justification": "Email states decision deadline is end of this month."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 93.0,
+              "justification": "The email maintains a consistently formal tone through professional vocabulary ('we require documentation', 'to meet our internal security requirements', 'allow for proper review and evaluation') and appropriate business etiquette. Word choice, structure, and formality are all well-aligned with the requested formal tone."
+            },
+            "conciseness_fluency": {
+              "score": 94.1,
+              "conciseness_subscore": 88.5,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 103,
+              "ref_words": 89,
+              "fluency_justification": "The email is grammatically flawless with natural flow, clear structure, and professional polish throughout, reading like skilled business correspondence."
+            },
+            "composite": 95.7
+          }
+        }
+      }
+    },
+    {
+      "id": 3,
+      "intent": "Apologize to a customer for a shipping delay and offer compensation",
+      "tone": "empathetic and apologetic",
+      "key_facts": [
+        "Order #58213 was delayed by five days due to a warehouse issue",
+        "The order shipped today and will arrive Friday",
+        "Offering a 15% discount on the next order as an apology",
+        "Customer can reply directly for any further help"
+      ],
+      "reference_email": {
+        "subject": "Apologies for the delay on order #58213",
+        "body": "Hi Marcus,\n\nI'm truly sorry for the delay with your order #58213. A warehouse issue on our end held it up by five days, and I completely understand how frustrating that is when you're expecting something on time.\n\nThe good news is that your order shipped today and is now on track to arrive this Friday. As an apology for the inconvenience, I'd like to offer you 15% off your next order.\n\nIf there's anything else I can do to help, please just reply to this email \u2014 I'm happy to assist.\n\nWith sincere apologies,\nElena\nCustomer Care"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Our apologies for the delay on order #58213",
+          "body": "Hi there,\n\nI'm truly sorry for the delay with your order #58213. Due to an issue at our warehouse, your order was held up by five days, and I completely understand how frustrating it is to wait longer than expected.\n\nThe good news is that your order shipped today and is on track to arrive this Friday. As an apology for the inconvenience, I'd also like to offer you a 15% discount on your next order.\n\nIf there's anything else I can do to help, please reply directly to this email and I'll be glad to assist.\n\nWith sincere apologies,\nThe Customer Care Team",
+          "reasoning": "The audience is a customer who has been inconvenienced by a late order and likely feels frustrated. An empathetic, apologetic tone means leading with a genuine acknowledgment, taking responsibility without excuses, and making them feel heard. I'll open with the apology, explain briefly the warehouse cause for order #58213's five-day delay, give the good news that it shipped today and arrives Friday, offer the 15% discount as a goodwill gesture, and invite a direct reply for further help. Structure: warm greeting, sincere apology, status update, compensation, open door, supportive sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Order #58213 was delayed by five days due to a warehouse issue",
+                  "covered": true,
+                  "justification": "Email states order #58213 was held up by five days due to an issue at the warehouse."
+                },
+                {
+                  "fact": "The order shipped today and will arrive Friday",
+                  "covered": true,
+                  "justification": "Email says the order shipped today and is on track to arrive this Friday."
+                },
+                {
+                  "fact": "Offering a 15% discount on the next order as an apology",
+                  "covered": true,
+                  "justification": "Email offers a 15% discount on the next order as an apology."
+                },
+                {
+                  "fact": "Customer can reply directly for any further help",
+                  "covered": true,
+                  "justification": "Email invites the customer to reply directly for further assistance."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 95.0,
+              "justification": "The email is spot-on for an empathetic and apologetic tone, opening with 'I'm truly sorry,' acknowledging the customer's frustration, offering compensation, and closing with 'With sincere apologies.' Warm, understanding, and consistently contrite throughout."
+            },
+            "conciseness_fluency": {
+              "score": 97.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 108,
+              "ref_words": 102,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, natural phrasing, and a polished professional tone throughout."
+            },
+            "composite": 97.5
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "We're sorry for the delay on order #58213\u2014here's how we're making it right",
+          "body": "Hi,\n\nI sincerely apologize for the delay on your order #58213. A warehouse issue on our end caused a five-day setback, and I know that's frustrating when you were counting on timely delivery.\n\nThe good news is your order shipped today and will arrive this Friday. To apologize for the inconvenience, I'd like to offer you a 15% discount on your next order\u2014just as a small token of our regret and appreciation for your patience.\n\nIf you have any questions or need anything else, please reply directly and I'll be happy to help.\n\nThank you for your understanding.\n\nBest regards,\nCustomer Service Team",
+          "reasoning": "The audience is a frustrated customer who experienced a shipping delay. They need acknowledgment of the inconvenience, clarity on current status, and tangible compensation to restore trust. Empathetic and apologetic tone means warm, genuine regret\u2014not defensive or corporate-sounding. I'll open with a direct apology, explain briefly what happened (warehouse issue), confirm the delay was five days, state that it shipped today with Friday arrival, offer the 15% discount compensation naturally, and invite them to reach out. The structure moves from apology \u2192 explanation \u2192 resolution \u2192 offer \u2192 invitation.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Order #58213 was delayed by five days due to a warehouse issue",
+                  "covered": true,
+                  "justification": "Email states 'A warehouse issue on our end caused a five-day setback' for order #58213."
+                },
+                {
+                  "fact": "The order shipped today and will arrive Friday",
+                  "covered": true,
+                  "justification": "Email states 'your order shipped today and will arrive this Friday.'"
+                },
+                {
+                  "fact": "Offering a 15% discount on the next order as an apology",
+                  "covered": true,
+                  "justification": "Email offers 'a 15% discount on your next order' as an apology."
+                },
+                {
+                  "fact": "Customer can reply directly for any further help",
+                  "covered": true,
+                  "justification": "Email says 'please reply directly and I'll be happy to help.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 90.0,
+              "justification": "The email is genuinely apologetic ('I sincerely apologize,' 'as a small token of our regret') and shows empathy by acknowledging the customer's frustration. The warm, considerate word choice aligns well with the requested tone, with only slight room for deeper emotional warmth."
+            },
+            "conciseness_fluency": {
+              "score": 97.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 108,
+              "ref_words": 102,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, natural phrasing, and consistent professional polish throughout."
+            },
+            "composite": 95.8
+          }
+        }
+      }
+    },
+    {
+      "id": 4,
+      "intent": "Invite team members to a project kickoff meeting",
+      "tone": "casual and friendly",
+      "key_facts": [
+        "Kickoff for the Project Helios website redesign",
+        "Meeting is Monday, 10:00-11:00am in Conference Room B",
+        "Attendees should review the design brief beforehand",
+        "Lunch will be provided afterward"
+      ],
+      "reference_email": {
+        "subject": "Project Helios kickoff \u2014 Monday 10am \ud83d\ude80",
+        "body": "Hey team,\n\nWe're officially kicking off the Project Helios website redesign and I'd love for you all to be there!\n\nLet's meet Monday from 10:00 to 11:00am in Conference Room B. Before then, please take a few minutes to look over the design brief so we can hit the ground running.\n\nAnd good news \u2014 lunch is on us right after, so stick around.\n\nSee you Monday!\nJordan"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Project Helios kickoff \u2014 Monday at 10am (lunch's on us!)",
+          "body": "Hey team,\n\nWe're kicking off the Project Helios website redesign, and I'd love for you all to be there! Let's meet Monday from 10:00 to 11:00am in Conference Room B to get things rolling.\n\nQuick favor: please give the design brief a read beforehand so we can dive right into the good stuff. And to sweeten the deal, lunch will be provided right after \u2014 so come hungry!\n\nSee you Monday,\nThe Project Team",
+          "reasoning": "Audience is internal team members joining a new project; they need the logistics and a bit of prep guidance, plus a reason to be excited. Casual and friendly means warm, upbeat, light language and contractions. I'll lead with the project name and energy, give the time and place, ask them to review the design brief ahead of time, and end on the lunch perk as a nice closer. All four facts woven in naturally.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Kickoff for the Project Helios website redesign",
+                  "covered": true,
+                  "justification": "Email states 'We're kicking off the Project Helios website redesign.'"
+                },
+                {
+                  "fact": "Meeting is Monday, 10:00-11:00am in Conference Room B",
+                  "covered": true,
+                  "justification": "Email says 'meet Monday from 10:00 to 11:00am in Conference Room B.'"
+                },
+                {
+                  "fact": "Attendees should review the design brief beforehand",
+                  "covered": true,
+                  "justification": "Email asks to 'give the design brief a read beforehand.'"
+                },
+                {
+                  "fact": "Lunch will be provided afterward",
+                  "covered": true,
+                  "justification": "Email states 'lunch will be provided right after.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 95.0,
+              "justification": "The email nails the casual and friendly tone with warm, conversational phrases like 'Hey team,' 'I'd love for you all to be there,' 'sweeten the deal,' and 'come hungry!' The word choice is relaxed and inviting throughout while remaining clear and approachable."
+            },
+            "conciseness_fluency": {
+              "score": 96.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 93.0,
+              "gen_words": 78,
+              "ref_words": 72,
+              "fluency_justification": "The email is grammatically flawless with smooth, natural flow and a polished, professional yet friendly tone, with no awkward phrasing."
+            },
+            "composite": 97.2
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Let's kick off Project Helios on Monday!",
+          "body": "Hey team,\n\nTime to bring Project Helios website redesign to life! We're holding our kickoff meeting on Monday from 10:00-11:00am in Conference Room B.\n\nBefore we meet, take a look at the design brief so we're all on the same page when we get together. And heads up\u2014we'll have lunch provided afterward, so you can stick around to keep the momentum going.\n\nLooking forward to seeing everyone there!\n\nCheers",
+          "reasoning": "Audience is team members who are already involved in Project Helios and need to know when and where to show up, plus what to prepare. Casual and friendly means warm, approachable language without corporate stiffness\u2014like talking to colleagues I know well. I'll open with enthusiasm about the kickoff, give the core details (day, time, room) early, mention the design brief prep as a heads-up rather than a demand, and end on a pleasant note about lunch. All four facts fit naturally into a conversational flow.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Kickoff for the Project Helios website redesign",
+                  "covered": true,
+                  "justification": "Email says 'holding our kickoff meeting' for 'Project Helios website redesign'."
+                },
+                {
+                  "fact": "Meeting is Monday, 10:00-11:00am in Conference Room B",
+                  "covered": true,
+                  "justification": "Email states 'on Monday from 10:00-11:00am in Conference Room B'."
+                },
+                {
+                  "fact": "Attendees should review the design brief beforehand",
+                  "covered": true,
+                  "justification": "Email says 'Before we meet, take a look at the design brief'."
+                },
+                {
+                  "fact": "Lunch will be provided afterward",
+                  "covered": true,
+                  "justification": "Email says 'we'll have lunch provided afterward'."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 92.0,
+              "justification": "The email uses casual, friendly language throughout\u2014'Hey team,' 'heads up,' 'Cheers,' and an upbeat, warm tone with phrases like 'bring to life' and 'keep the momentum going.' It hits the requested casual and friendly tone very well while staying clear and approachable."
+            },
+            "conciseness_fluency": {
+              "score": 95.0,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 90.0,
+              "gen_words": 76,
+              "ref_words": 72,
+              "fluency_justification": "The email is grammatically clean, flows naturally, and reads professionally with effective use of casual connectors, with only the slightly informal sign-off keeping it from a perfect score."
+            },
+            "composite": 95.7
+          }
+        }
+      }
+    },
+    {
+      "id": 5,
+      "intent": "Urgently notify stakeholders of a production outage and next update time",
+      "tone": "urgent but reassuring",
+      "key_facts": [
+        "The payments API has been down since 9:15am due to a database failover",
+        "Engineering is actively working on a fix",
+        "No customer payment data has been lost",
+        "Next status update will be sent within 30 minutes"
+      ],
+      "reference_email": {
+        "subject": "[URGENT] Payments API outage \u2014 investigation in progress",
+        "body": "Hi all,\n\nWe are currently experiencing an outage of the payments API, down since 9:15am following a database failover. Our engineering team is actively working on a fix and treating this as our top priority.\n\nImportantly, no customer payment data has been lost \u2014 this is a service availability issue only.\n\nWe will send the next status update within 30 minutes, or sooner if the service is restored. Thank you for your patience while we resolve this.\n\nRegards,\nThe Reliability Team"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "ACTION: Payments API Outage \u2014 Update in 30 Minutes",
+          "body": "Hi all,\n\nWe're writing to make you aware of an active production incident. Our payments API has been down since 9:15am following a database failover. Engineering is actively working on a fix and treating this as top priority.\n\nImportantly, no customer payment data has been lost. We understand the impact this has and want to keep you fully informed as we resolve it.\n\nWe will send the next status update within 30 minutes, or sooner if the situation changes.\n\nThank you for your patience,\nThe Engineering Team",
+          "reasoning": "The audience is internal and external stakeholders who need to know a critical system is down and that it's being handled. Urgent but reassuring means I should signal the seriousness immediately (clear subject, prompt acknowledgment) while calming concern (active work, no data lost, committed update cadence). Structure: brief greeting, lead with the outage and cause, confirm engineering is on it, reassure on data safety, then commit to the next update window. Keep it tight given the urgency. All four facts woven in: down since 9:15am due to database failover, engineering actively working, no payment data lost, next update within 30 minutes.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "The payments API has been down since 9:15am due to a database failover",
+                  "covered": true,
+                  "justification": "Email states payments API has been down since 9:15am following a database failover."
+                },
+                {
+                  "fact": "Engineering is actively working on a fix",
+                  "covered": true,
+                  "justification": "Email states Engineering is actively working on a fix and treating it as top priority."
+                },
+                {
+                  "fact": "No customer payment data has been lost",
+                  "covered": true,
+                  "justification": "Email explicitly states no customer payment data has been lost."
+                },
+                {
+                  "fact": "Next status update will be sent within 30 minutes",
+                  "covered": true,
+                  "justification": "Email states next status update will be sent within 30 minutes, or sooner if situation changes."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 93.0,
+              "justification": "The email effectively conveys urgency through phrases like 'active production incident,' 'top priority,' and the 30-minute update commitment, while reassuring readers with 'no customer payment data has been lost' and 'want to keep you fully informed.' The balance of urgency and calm reassurance is well-executed with appropriate professional warmth."
+            },
+            "conciseness_fluency": {
+              "score": 97.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 89,
+              "ref_words": 81,
+              "fluency_justification": "The email is grammatically flawless with smooth, natural transitions and a polished, professional tone throughout."
+            },
+            "composite": 96.8
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "URGENT: Payments API outage \u2014 status update coming within 30 minutes",
+          "body": "Hello,\n\nWe are currently experiencing an outage affecting the payments API, which went down at 9:15am this morning due to a database failover. Our engineering team is actively working on a fix right now.\n\nWe want to be clear: no customer payment data has been lost. Your data security and system integrity remain intact.\n\nWe will send a full status update within the next 30 minutes with more details on the timeline to restoration. We appreciate your patience as we work through this.\n\nRegards,\nOps Team",
+          "reasoning": "Audience is stakeholders who need immediate transparency about a critical issue. Urgent but reassuring means direct and honest about severity, but confident about safety and progress. I'll open with the core issue and timing, follow with what's being done and what we're protecting, then set clear expectations for the next update. All four facts must be present without sounding panicked. Structure: brief greeting, impact statement, status of response, data safety assurance, next steps, professional sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "The payments API has been down since 9:15am due to a database failover",
+                  "covered": true,
+                  "justification": "Email states payments API went down at 9:15am this morning due to a database failover."
+                },
+                {
+                  "fact": "Engineering is actively working on a fix",
+                  "covered": true,
+                  "justification": "Email says engineering team is actively working on a fix right now."
+                },
+                {
+                  "fact": "No customer payment data has been lost",
+                  "covered": true,
+                  "justification": "Email explicitly states no customer payment data has been lost."
+                },
+                {
+                  "fact": "Next status update will be sent within 30 minutes",
+                  "covered": true,
+                  "justification": "Email says they will send a full status update within the next 30 minutes."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 88.0,
+              "justification": "The email conveys urgency through the active language about the outage and immediate fixes, while reassuring readers with clear statements about data safety and a promised follow-up. It could lean slightly more urgent in phrasing, but the balance of urgency and reassurance is well-executed."
+            },
+            "conciseness_fluency": {
+              "score": 96.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 93.0,
+              "gen_words": 87,
+              "ref_words": 81,
+              "fluency_justification": "The email is grammatically flawless with clean, professional phrasing and smooth transitions, reading like skilled professional writing with only the minor redundancy of '9:15am this morning' as a slight blemish."
+            },
+            "composite": 94.8
+          }
+        }
+      }
+    },
+    {
+      "id": 6,
+      "intent": "Reach out cold to a potential partner to explore collaboration",
+      "tone": "professional and personable",
+      "key_facts": [
+        "Our company builds AI tools for independent bookstores",
+        "We admired their recent campaign supporting local authors",
+        "We see potential to co-promote a shop-local reading program",
+        "Would like to schedule a 20-minute intro call next week"
+      ],
+      "reference_email": {
+        "subject": "Idea for a shop-local reading program",
+        "body": "Hi Naomi,\n\nI'm reaching out because I've been following your recent campaign supporting local authors, and it really resonated with us \u2014 it's exactly the kind of community-first thinking we admire.\n\nMy company builds AI tools for independent bookstores, and I think there's a natural fit between our work and yours. I'd love to explore whether we could co-promote a shop-local reading program that brings even more attention to local writers and the stores that champion them.\n\nWould you be open to a quick 20-minute intro call next week? I'd be glad to work around your schedule.\n\nWarm regards,\nTom Alvarez"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Co-promoting a shop-local reading program?",
+          "body": "Hi there,\n\nI've been following your recent campaign supporting local authors, and it really resonated with us \u2014 it's exactly the kind of community-first work we care about.\n\nI lead a company that builds AI tools for independent bookstores, and seeing your campaign sparked an idea: there could be real potential for us to co-promote a shop-local reading program together, pairing your reach with our network of independent shops.\n\nWould you be open to a 20-minute intro call next week to explore whether it's a fit? I'd love to share a few thoughts and hear what you're working toward.\n\nLooking forward to connecting,\nThe Team",
+          "reasoning": "Audience is a prospective partner who hasn't heard from us before, so the email needs to feel warm and specific enough to earn a reply, while staying professional. Personable means leading with genuine appreciation for their work rather than a sales pitch. I'll open with the compliment about their local-authors campaign to show this isn't generic, briefly introduce who we are (AI tools for independent bookstores), connect the two with the shared shop-local reading program idea, and close with a low-commitment ask for a 20-minute intro call next week. All four facts are woven in: their campaign, our company, the co-promotion idea, and the call request.",
+          "scores": {
+            "fact_coverage": {
+              "score": 90.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [
+                "Pairing your reach with our network of independent shops"
+              ],
+              "detail": [
+                {
+                  "fact": "Our company builds AI tools for independent bookstores",
+                  "covered": true,
+                  "justification": "Email states 'I lead a company that builds AI tools for independent bookstores'."
+                },
+                {
+                  "fact": "We admired their recent campaign supporting local authors",
+                  "covered": true,
+                  "justification": "Email says 'I've been following your recent campaign supporting local authors, and it really resonated with us'."
+                },
+                {
+                  "fact": "We see potential to co-promote a shop-local reading program",
+                  "covered": true,
+                  "justification": "Email mentions 'real potential for us to co-promote a shop-local reading program together'."
+                },
+                {
+                  "fact": "Would like to schedule a 20-minute intro call next week",
+                  "covered": true,
+                  "justification": "Email asks 'Would you be open to a 20-minute intro call next week'."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 87.0,
+              "justification": "The email strikes a strong balance between professionalism (clear value proposition, specific call to action) and personability (warm opening referencing their campaign, conversational phrasing). Minor drift comes from the generic 'Hi there' and impersonal 'The Team' sign-off, which slightly undercut the personable warmth."
+            },
+            "conciseness_fluency": {
+              "score": 94.9,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 89.6,
+              "fluency_subscore": 94.0,
+              "gen_words": 113,
+              "ref_words": 110,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, varied sentence structure, and polished professional phrasing, with only the slightly generic sign-off keeping it just short of perfect."
+            },
+            "composite": 90.6
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Collaboration idea: co-promoting local author reading programs",
+          "body": "Hi there,\n\nI came across your recent campaign supporting local authors, and it really resonated with what we're building. Our company creates AI tools designed specifically for independent bookstores, and I think there's genuine potential for us to work together.\n\nWhat caught my eye is that your commitment to author support aligns perfectly with something we'd like to explore: a co-promoted shop-local reading program that could benefit both independent booksellers and the authors they champion. I'd love to walk through how this might work.\n\nWould you have 20 minutes next week for a quick intro call? I'm happy to work around your schedule.\n\nLooking forward to connecting,\nBest regards",
+          "reasoning": "Audience is a prospective business partner who doesn't know us yet, so I need to establish credibility and mutual interest quickly. Professional and personable means warm but not overly casual\u2014genuine admiration without flattery, clear business value without hard sell. I'll open with what drew us to them (the local authors campaign), explain what we do and why it aligns, propose the specific collaboration idea, and end with a low-pressure ask for a brief call. All four facts will flow naturally through the pitch. Structure: greeting, context/credibility, proposal, call-to-action, sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Our company builds AI tools for independent bookstores",
+                  "covered": true,
+                  "justification": "Email states 'Our company creates AI tools designed specifically for independent bookstores.'"
+                },
+                {
+                  "fact": "We admired their recent campaign supporting local authors",
+                  "covered": true,
+                  "justification": "Email references 'your recent campaign supporting local authors, and it really resonated.'"
+                },
+                {
+                  "fact": "We see potential to co-promote a shop-local reading program",
+                  "covered": true,
+                  "justification": "Email mentions 'a co-promoted shop-local reading program.'"
+                },
+                {
+                  "fact": "Would like to schedule a 20-minute intro call next week",
+                  "covered": true,
+                  "justification": "Email asks 'Would you have 20 minutes next week for a quick intro call?'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 90.0,
+              "justification": "The email strikes an excellent balance between professionalism and personability, using warm phrases like 'it really resonated' and 'I'd love to walk through' while maintaining a polished, business-appropriate structure. The friendly greeting, collaborative framing, and accommodating tone ('happy to work around your schedule') hit the requested tone nearly perfectly."
+            },
+            "conciseness_fluency": {
+              "score": 95.0,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 90.0,
+              "gen_words": 116,
+              "ref_words": 110,
+              "fluency_justification": "The email is grammatically clean, flows naturally, and reads with professional polish, with only the minor redundancy of pairing 'Looking forward to connecting' with 'Best regards' in the sign-off."
+            },
+            "composite": 95.0
+          }
+        }
+      }
+    },
+    {
+      "id": 7,
+      "intent": "Decline a meeting request politely and suggest an alternative",
+      "tone": "polite and professional",
+      "key_facts": [
+        "Cannot attend the proposed Wednesday workshop due to a scheduling conflict",
+        "Still very interested in the topic of supply chain automation",
+        "Available the following Tuesday or Wednesday afternoon",
+        "Happy to receive any materials shared at the workshop"
+      ],
+      "reference_email": {
+        "subject": "Re: Supply chain automation workshop",
+        "body": "Hi Rebecca,\n\nThank you so much for the invitation to Wednesday's supply chain automation workshop. Unfortunately, I have a scheduling conflict and won't be able to join this time, though the topic is one I'm genuinely interested in.\n\nWould it be possible to connect the following week instead? I'm free Tuesday or Wednesday afternoon and would welcome the chance to discuss it properly.\n\nIn the meantime, if any materials are shared at the workshop, I'd be grateful if you could pass them along.\n\nThanks again, and apologies for the conflict.\n\nBest,\nDavid"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Re: Wednesday Workshop \u2014 Conflict, but Keen to Connect",
+          "body": "Hi there,\n\nThank you for the invitation to Wednesday's workshop. Unfortunately, I have a scheduling conflict and won't be able to attend.\n\nI'm genuinely interested in the topic of supply chain automation and would still love to take part in the conversation. If it works on your end, I'm available the following Tuesday or Wednesday afternoon and would be glad to find a time that suits.\n\nIn the meantime, if any materials are shared at the workshop, I'd very much appreciate receiving them.\n\nThanks again, and I look forward to connecting soon.\n\nBest regards,\nJordan",
+          "reasoning": "The audience is the workshop organizer or colleague who invited me. They need a clear, courteous decline that doesn't sound dismissive, plus a path forward. Polite and professional means warm, appreciative, and concise without being overly casual. I'll open by thanking them and declining the Wednesday workshop due to the scheduling conflict, affirm my genuine interest in supply chain automation, propose the following Tuesday or Wednesday afternoon as alternatives, and offer to receive any shared materials. Structure: greeting, decline with reason, interest, alternative availability, materials offer, sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Cannot attend the proposed Wednesday workshop due to a scheduling conflict",
+                  "covered": true,
+                  "justification": "Email states 'I have a scheduling conflict and won't be able to attend' Wednesday's workshop."
+                },
+                {
+                  "fact": "Still very interested in the topic of supply chain automation",
+                  "covered": true,
+                  "justification": "Email says 'I'm genuinely interested in the topic of supply chain automation.'"
+                },
+                {
+                  "fact": "Available the following Tuesday or Wednesday afternoon",
+                  "covered": true,
+                  "justification": "Email states 'I'm available the following Tuesday or Wednesday afternoon.'"
+                },
+                {
+                  "fact": "Happy to receive any materials shared at the workshop",
+                  "covered": true,
+                  "justification": "Email says 'if any materials are shared at the workshop, I'd very much appreciate receiving them.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 93.0,
+              "justification": "The email maintains a consistently polite and professional tone throughout, with courteous expressions of gratitude, warmth, and proper formality. Word choices like 'genuinely interested,' 'would be glad,' and 'very much appreciate' strike an excellent balance between professionalism and approachability."
+            },
+            "conciseness_fluency": {
+              "score": 97.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 100,
+              "ref_words": 97,
+              "fluency_justification": "The email is grammatically flawless with smooth, natural transitions and polished professional phrasing throughout, reading exactly like a skilled professional wrote it."
+            },
+            "composite": 96.8
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Unable to attend Wednesday workshop\u2014alternative times available",
+          "body": "Hi,\n\nThank you for the invitation to the workshop on Wednesday. I appreciate you thinking of me, and I'm genuinely interested in the supply chain automation topic.\n\nUnfortunately, I have a scheduling conflict that day and won't be able to attend. That said, I'd still like to stay connected to the discussion. Would you have availability the following Tuesday or Wednesday afternoon? I'm flexible on either day and would be happy to find a time that works.\n\nIn the meantime, please feel free to share any materials from the workshop. I'd like to review them and stay up to speed.\n\nThank you for understanding,\nBest regards",
+          "reasoning": "Audience is someone who invited me to a workshop\u2014likely a colleague or external contact. They need a clear, respectful decline with an alternative so the relationship stays positive. Polite and professional means warm but formal, gracious about the invitation, and constructive rather than dismissive. I'll open by thanking them and declining the Wednesday workshop, explain briefly that I have a scheduling conflict, reaffirm genuine interest in the topic, propose two alternative times, and offer to catch up via materials. This hits all four facts naturally without sounding robotic.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Cannot attend the proposed Wednesday workshop due to a scheduling conflict",
+                  "covered": true,
+                  "justification": "Email states 'I have a scheduling conflict that day and won't be able to attend.'"
+                },
+                {
+                  "fact": "Still very interested in the topic of supply chain automation",
+                  "covered": true,
+                  "justification": "Email says 'I'm genuinely interested in the supply chain automation topic.'"
+                },
+                {
+                  "fact": "Available the following Tuesday or Wednesday afternoon",
+                  "covered": true,
+                  "justification": "Email asks about availability 'the following Tuesday or Wednesday afternoon.'"
+                },
+                {
+                  "fact": "Happy to receive any materials shared at the workshop",
+                  "covered": true,
+                  "justification": "Email says 'please feel free to share any materials from the workshop.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 95.0,
+              "justification": "The email maintains a consistently polite and professional tone through courteous expressions of gratitude, respectful phrasing of the scheduling conflict, and a warm yet appropriately formal closing. Word choice and formality are well-aligned with the requested tone."
+            },
+            "conciseness_fluency": {
+              "score": 93.8,
+              "conciseness_subscore": 91.1,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 93.0,
+              "gen_words": 111,
+              "ref_words": 97,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions and polished professional phrasing throughout, reading naturally like a skilled writer composed it."
+            },
+            "composite": 96.3
+          }
+        }
+      }
+    },
+    {
+      "id": 8,
+      "intent": "Thank a mentor and share a career update",
+      "tone": "sincere and warm",
+      "key_facts": [
+        "Accepted a senior product manager role at Brightwave starting in March",
+        "Their advice on storytelling in interviews made a real difference",
+        "Would like to stay in touch and treat them to coffee",
+        "Genuinely grateful for their support over the past year"
+      ],
+      "reference_email": {
+        "subject": "A thank you \u2014 and some exciting news",
+        "body": "Hi Catherine,\n\nI wanted to share some news and, more importantly, say thank you. I've accepted a senior product manager role at Brightwave, starting in March, and I couldn't be more excited.\n\nYour advice on weaving storytelling into my interviews genuinely made the difference \u2014 I went in far more confident and it showed. I'm so grateful for the time and support you've given me over the past year.\n\nI'd love to stay in touch, and the next coffee is on me. Are you free sometime in the coming weeks?\n\nWith heartfelt thanks,\nAisha"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "A thank you and some happy news",
+          "body": "Hi Maria,\n\nI wanted to share some news with you first: I've accepted a senior product manager role at Brightwave, starting in March. I'm thrilled, and I genuinely don't think I'd be here without your guidance.\n\nYour advice on storytelling in interviews made a real difference. Learning to frame my experience as a clear narrative changed how I showed up in those conversations, and it's something I'll carry forward well beyond this role.\n\nMore than any single tip, I'm grateful for your support over the past year. It's meant a great deal to me.\n\nI'd love to stay in touch, and to treat you to coffee whenever your schedule allows. Just say the word and I'll make it happen.\n\nWith heartfelt thanks,\nJordan",
+          "reasoning": "The audience is a mentor who has supported the writer over the past year, so the email should feel personal and heartfelt rather than formal. Sincere and warm means genuine gratitude, specific acknowledgment, and a personal touch without gushing or cliches. I'll open warmly, share the news of the senior product manager role at Brightwave starting in March, credit their storytelling advice specifically, express genuine thanks for the past year, and close by inviting them for coffee and staying in touch. Structure: friendly greeting, the news, the gratitude, the invitation, warm sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Accepted a senior product manager role at Brightwave starting in March",
+                  "covered": true,
+                  "justification": "Email states 'I've accepted a senior product manager role at Brightwave, starting in March.'"
+                },
+                {
+                  "fact": "Their advice on storytelling in interviews made a real difference",
+                  "covered": true,
+                  "justification": "Email states 'Your advice on storytelling in interviews made a real difference.'"
+                },
+                {
+                  "fact": "Would like to stay in touch and treat them to coffee",
+                  "covered": true,
+                  "justification": "Email says 'I'd love to stay in touch, and to treat you to coffee.'"
+                },
+                {
+                  "fact": "Genuinely grateful for their support over the past year",
+                  "covered": true,
+                  "justification": "Email says 'I'm grateful for your support over the past year.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 95.0,
+              "justification": "The email is consistently sincere and warm, with genuine expressions of gratitude ('genuinely,' 'meant a great deal,' 'heartfelt thanks') and a personal, heartfelt tone throughout. Word choice and warmth align spot-on with the requested tone."
+            },
+            "conciseness_fluency": {
+              "score": 82.1,
+              "conciseness_subscore": 48.6,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 133,
+              "ref_words": 98,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, varied sentence structure, and polished professional phrasing throughout."
+            },
+            "composite": 92.4
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Thank you\u2014and a career update",
+          "body": "Hi [Mentor's name],\n\nI wanted to reach out and thank you. Over the past year, you've given me guidance that made a real difference, and I'm grateful for the time and thoughtfulness you've invested in me.\n\nI'm excited to share that I've accepted a senior product manager role at Brightwave, and I'll be starting in March. As I went through the interview process, I found myself coming back to your advice on storytelling\u2014the way you talked about connecting interview answers to a larger narrative genuinely changed how I approached those conversations. It made all the difference.\n\nI'd love to stay in touch and take you out for coffee soon to catch up properly. You've been a real mentor to me, and I'd like to keep that connection.\n\nThank you again for everything.\n\nWarmly,\n[Your name]",
+          "reasoning": "Audience is a mentor who has invested time and care in this person's development. They deserve genuine gratitude and a substantive update that shows their mentorship mattered. Sincere and warm means heartfelt but not overly casual\u2014expressing real appreciation without being effusive. I'll open with thanks, share the career news (the new role and start date), specifically acknowledge their advice on storytelling and its impact, then propose staying connected through coffee. The structure moves from gratitude to news to forward-looking connection, all tied together by genuine appreciation.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Accepted a senior product manager role at Brightwave starting in March",
+                  "covered": true,
+                  "justification": "Email states 'I've accepted a senior product manager role at Brightwave, and I'll be starting in March.'"
+                },
+                {
+                  "fact": "Their advice on storytelling in interviews made a real difference",
+                  "covered": true,
+                  "justification": "Email references 'your advice on storytelling' and says 'It made all the difference.'"
+                },
+                {
+                  "fact": "Would like to stay in touch and treat them to coffee",
+                  "covered": true,
+                  "justification": "Email says 'I'd love to stay in touch and take you out for coffee soon.'"
+                },
+                {
+                  "fact": "Genuinely grateful for their support over the past year",
+                  "covered": true,
+                  "justification": "Email says 'Over the past year, you've given me guidance... and I'm grateful.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 95.0,
+              "justification": "The email is genuinely warm and sincere, using heartfelt expressions of gratitude, personal acknowledgment of the mentor's specific impact, and a friendly closing ('Warmly'). The word choice and emotional register align spot-on with the requested tone."
+            },
+            "conciseness_fluency": {
+              "score": 73.1,
+              "conciseness_subscore": 22.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 93.0,
+              "gen_words": 146,
+              "ref_words": 98,
+              "fluency_justification": "The email is grammatically flawless with smooth, natural flow and polished professional phrasing, with only minor redundancy ('genuinely changed' followed by 'made all the difference') preventing a perfect score."
+            },
+            "composite": 89.4
+          }
+        }
+      }
+    },
+    {
+      "id": 9,
+      "intent": "Remind a client of an overdue invoice firmly but courteously",
+      "tone": "firm but courteous",
+      "key_facts": [
+        "Invoice #2049 for $3,200 was due on the 1st and is now two weeks overdue",
+        "Payment can be made by bank transfer or the online portal",
+        "A late fee of 2% will apply after the 30th",
+        "Happy to discuss a payment plan if needed"
+      ],
+      "reference_email": {
+        "subject": "Reminder: Invoice #2049 now overdue",
+        "body": "Dear Mr. Thompson,\n\nI hope you're well. This is a friendly reminder that invoice #2049 for $3,200, due on the 1st, is now two weeks overdue.\n\nPayment can be made by bank transfer or through our online portal at your convenience. Please note that a late fee of 2% will apply to balances unpaid after the 30th.\n\nIf you're experiencing any difficulty, we'd be glad to discuss a payment plan that works for you \u2014 just let me know.\n\nThank you for your prompt attention to this matter.\n\nBest regards,\nLinda Park\nAccounts Receivable"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Reminder: Invoice #2049 is now overdue",
+          "body": "Hi there,\n\nI hope you're well. I'm writing to follow up on invoice #2049 for $3,200, which was due on the 1st and is now two weeks overdue.\n\nWhen convenient, payment can be made by bank transfer or through our online portal. To avoid a 2% late fee, which will apply to the outstanding balance after the 30th, we'd appreciate settlement before then.\n\nIf the timing is difficult, we're happy to discuss a payment plan that works for you \u2014 just let us know.\n\nThank you for your prompt attention to this.\n\nBest regards,\nAccounts Receivable",
+          "reasoning": "The audience is a client who has missed a payment deadline. They need a clear, unambiguous reminder that nonetheless preserves the relationship. Firm but courteous means direct about the facts and the consequence, but warm in tone and free of accusation. I'll open politely, state the overdue invoice and amount with its due date and how late it is, give the payment options, note the upcoming late fee as a gentle deadline, and offer a payment plan to show flexibility. Structure: greeting, the reminder, payment methods, the late-fee consequence, the flexible offer, and a courteous sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Invoice #2049 for $3,200 was due on the 1st and is now two weeks overdue",
+                  "covered": true,
+                  "justification": "Email states invoice #2049 for $3,200 was due on the 1st and is now two weeks overdue."
+                },
+                {
+                  "fact": "Payment can be made by bank transfer or the online portal",
+                  "covered": true,
+                  "justification": "Email states payment can be made by bank transfer or through the online portal."
+                },
+                {
+                  "fact": "A late fee of 2% will apply after the 30th",
+                  "covered": true,
+                  "justification": "Email mentions a 2% late fee will apply to the outstanding balance after the 30th."
+                },
+                {
+                  "fact": "Happy to discuss a payment plan if needed",
+                  "covered": true,
+                  "justification": "Email says they're happy to discuss a payment plan that works for you."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 92.0,
+              "justification": "The email balances firmness (clear mention of overdue status, late fee, deadline) with courtesy (warm greeting, polite phrasing, offer of a payment plan, thanks). The tone is professional and well-calibrated, hitting the requested 'firm but courteous' note almost perfectly."
+            },
+            "conciseness_fluency": {
+              "score": 97.0,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 94.0,
+              "gen_words": 100,
+              "ref_words": 97,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, varied sentence structure, and polished professional phrasing throughout."
+            },
+            "composite": 96.3
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Invoice #2049 \u2013 Payment now two weeks overdue",
+          "body": "Dear [Client Name],\n\nI'm writing to follow up on Invoice #2049 for $3,200, which was due on the 1st and is now two weeks overdue. We haven't yet received payment and would appreciate your prompt attention to this matter.\n\nPayment can be made by bank transfer or through our online portal. If you need the payment details, I'm happy to resend them.\n\nPlease note that a late fee of 2% will apply after the 30th, so we'd like to resolve this before then. That said, if you're facing any challenges with payment timing, I'm happy to discuss a payment plan that works for your situation.\n\nPlease let me know how you'd like to proceed.\n\nBest regards,\n[Your Name]",
+          "reasoning": "Audience is a client who has missed a payment deadline. They need to understand the seriousness without feeling attacked, and they need clear options for resolution. Firm but courteous means direct and professional, not apologetic, but leaving room for dialogue. I'll open by stating the facts clearly (invoice number, amount, due date, current status), then provide two payment methods as practical next steps, mention the upcoming late fee as a real consequence (not a threat), and end with a collaborative offer about payment plans. Structure: greeting, fact statement, options, consequence, offer, professional sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Invoice #2049 for $3,200 was due on the 1st and is now two weeks overdue",
+                  "covered": true,
+                  "justification": "The email states Invoice #2049 for $3,200 was due on the 1st and is now two weeks overdue."
+                },
+                {
+                  "fact": "Payment can be made by bank transfer or the online portal",
+                  "covered": true,
+                  "justification": "The email says payment can be made by bank transfer or through the online portal."
+                },
+                {
+                  "fact": "A late fee of 2% will apply after the 30th",
+                  "covered": true,
+                  "justification": "The email notes a late fee of 2% will apply after the 30th."
+                },
+                {
+                  "fact": "Happy to discuss a payment plan if needed",
+                  "covered": true,
+                  "justification": "The email offers to discuss a payment plan if facing challenges."
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 93.0,
+              "justification": "The email strikes an excellent balance between firmness (clear deadlines, late fee notice, direct request for payment) and courtesy (polite phrasing, offer to resend details, willingness to discuss a payment plan). Word choice and warmth align well with 'firm but courteous,' with only minor softening that doesn't detract from the firm tone."
+            },
+            "conciseness_fluency": {
+              "score": 85.6,
+              "conciseness_subscore": 60.2,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 126,
+              "ref_words": 97,
+              "fluency_justification": "The email is grammatically flawless with smooth transitions, professional polish, and natural phrasing throughout."
+            },
+            "composite": 92.9
+          }
+        }
+      }
+    },
+    {
+      "id": 10,
+      "intent": "Announce a new product feature to existing users",
+      "tone": "upbeat and concise",
+      "key_facts": [
+        "Launching dark mode across web and mobile apps starting today",
+        "Users can enable it in Settings under Appearance",
+        "Built in response to the most-requested feature on our roadmap",
+        "Feedback can be shared through the in-app feedback button"
+      ],
+      "reference_email": {
+        "subject": "Dark mode is here \ud83c\udf19",
+        "body": "Hi there,\n\nYou asked, and we listened \u2014 dark mode is now live across both our web and mobile apps, starting today!\n\nIt was the most-requested feature on our roadmap, so we're thrilled to finally hand it over to you. To turn it on, just head to Settings \u2192 Appearance and pick your look.\n\nGive it a try and let us know what you think using the in-app feedback button. We'd love to hear from you.\n\nEnjoy,\nThe Product Team"
+      },
+      "outputs": {
+        "Opus 4.8 (advanced)": {
+          "subject": "Dark mode is here \u2014 turn it on today",
+          "body": "Hi there,\n\nGreat news: dark mode is rolling out across our web and mobile apps starting today!\n\nThis one's for you \u2014 dark mode was the most-requested feature on our roadmap, and we're thrilled to finally bring it to life. To switch it on, head to Settings and tap Appearance.\n\nGive it a try and let us know what you think using the in-app feedback button \u2014 your input shapes what we build next.\n\nEnjoy the new look,\nThe Product Team",
+          "reasoning": "Audience is existing users who already know the product, so I can be direct and celebratory. Upbeat and concise means short sentences, energetic word choice, no fluff. I'll lead with the launch news, note it's the top-requested feature to make them feel heard, tell them exactly where to turn it on (Settings > Appearance), confirm it's on web and mobile starting today, and invite feedback via the in-app button. Structure: friendly greeting, punchy announcement, how-to, feedback ask, warm sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Launching dark mode across web and mobile apps starting today",
+                  "covered": true,
+                  "justification": "Email states 'dark mode is rolling out across our web and mobile apps starting today!'"
+                },
+                {
+                  "fact": "Users can enable it in Settings under Appearance",
+                  "covered": true,
+                  "justification": "Email says 'head to Settings and tap Appearance.'"
+                },
+                {
+                  "fact": "Built in response to the most-requested feature on our roadmap",
+                  "covered": true,
+                  "justification": "Email states 'dark mode was the most-requested feature on our roadmap.'"
+                },
+                {
+                  "fact": "Feedback can be shared through the in-app feedback button",
+                  "covered": true,
+                  "justification": "Email says 'let us know what you think using the in-app feedback button.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 92.0,
+              "justification": "The email is genuinely upbeat with energetic phrasing like 'Great news,' 'thrilled,' and 'Enjoy the new look,' while staying tight and scannable. It's concise and warm, matching the requested tone almost perfectly with only very slight room for trimming."
+            },
+            "conciseness_fluency": {
+              "score": 97.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 100.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 83,
+              "ref_words": 82,
+              "fluency_justification": "The email is grammatically flawless with natural flow, effective use of punctuation, and polished professional phrasing throughout."
+            },
+            "composite": 96.5
+          }
+        },
+        "Haiku 4.5 (advanced)": {
+          "subject": "Dark mode is here\u2014enable it now in Settings",
+          "body": "Hi there,\n\nGreat news: dark mode is launching today across our web and mobile apps. You can enable it anytime in Settings under Appearance.\n\nThis was the most-requested feature on our roadmap, and we're thrilled to finally deliver it for you. As you explore it, please share any feedback through the in-app feedback button\u2014we're always listening.\n\nHappy mode-switching!\n\nThe Team",
+          "reasoning": "Audience is existing users who have been waiting for this feature. Upbeat and concise means enthusiastic but not flowery\u2014energetic, quick to the point, and celebratory without excess words. I'll open with the announcement, explain how to access it, acknowledge it was their most-requested feature (which validates their input), and invite ongoing feedback. All four facts flow naturally in a short, friendly message. Structure: greeting, announcement + how-to, acknowledgment of user demand, feedback invitation, brief sign-off.",
+          "scores": {
+            "fact_coverage": {
+              "score": 100.0,
+              "facts_total": 4,
+              "facts_covered": 4,
+              "coverage_pct": 100.0,
+              "hallucinations": [],
+              "detail": [
+                {
+                  "fact": "Launching dark mode across web and mobile apps starting today",
+                  "covered": true,
+                  "justification": "Email states 'dark mode is launching today across our web and mobile apps.'"
+                },
+                {
+                  "fact": "Users can enable it in Settings under Appearance",
+                  "covered": true,
+                  "justification": "Email says 'You can enable it anytime in Settings under Appearance.'"
+                },
+                {
+                  "fact": "Built in response to the most-requested feature on our roadmap",
+                  "covered": true,
+                  "justification": "Email states 'This was the most-requested feature on our roadmap.'"
+                },
+                {
+                  "fact": "Feedback can be shared through the in-app feedback button",
+                  "covered": true,
+                  "justification": "Email says 'please share any feedback through the in-app feedback button.'"
+                }
+              ]
+            },
+            "tone_accuracy": {
+              "score": 88.0,
+              "justification": "The email is upbeat with enthusiastic phrasing like 'Great news,' 'thrilled,' and 'Happy mode-switching!' It's fairly concise overall, though the middle paragraph adds a touch of extra detail that slightly softens the brevity."
+            },
+            "conciseness_fluency": {
+              "score": 96.5,
+              "conciseness_subscore": 100.0,
+              "readability_subscore": 95.0,
+              "fluency_subscore": 95.0,
+              "gen_words": 66,
+              "ref_words": 82,
+              "fluency_justification": "The email is grammatically flawless with natural flow, clear transitions, and a polished professional tone throughout."
+            },
+            "composite": 94.8
+          }
+        }
+      }
+    }
+  ],
+  "averages": {
+    "Opus 4.8 (advanced)": {
+      "fact_coverage": 99.0,
+      "tone_accuracy": 93.2,
+      "conciseness_fluency": 94.5,
+      "composite": 95.5
+    },
+    "Haiku 4.5 (advanced)": {
+      "fact_coverage": 100.0,
+      "tone_accuracy": 91.7,
+      "conciseness_fluency": 91.3,
+      "composite": 94.3
+    }
+  }
+}

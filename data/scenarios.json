@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "intent": "Follow up after a sales meeting and propose next steps",
+    "key_facts": [
+      "We met on Tuesday to discuss the Acme analytics platform",
+      "The annual license is $48,000 with onboarding included",
+      "A 30-day free pilot is available for up to 10 users",
+      "Proposing a follow-up call on Thursday at 2pm EST"
+    ],
+    "tone": "professional and warm",
+    "reference_email": {
+      "subject": "Great connecting Tuesday — next steps on the analytics pilot",
+      "body": "Hi Daniel,\n\nThank you again for taking the time to meet on Tuesday to walk through the Acme analytics platform. I enjoyed learning more about your team's reporting goals.\n\nTo recap what we discussed: the annual license comes in at $48,000 with onboarding included, and we'd be glad to set you up with a 30-day free pilot for up to 10 users so your team can evaluate it hands-on before committing.\n\nWould Thursday at 2pm EST work for a quick follow-up call to map out the pilot? If another time suits you better, just let me know.\n\nLooking forward to it,\nSarah"
+    }
+  },
+  {
+    "id": 2,
+    "intent": "Request detailed proposal information from a vendor",
+    "key_facts": [
+      "Interested in the vendor's managed cloud backup service",
+      "Need pricing for 50TB of storage with daily backups",
+      "Require SOC 2 Type II compliance documentation",
+      "Decision deadline is end of the month"
+    ],
+    "tone": "formal",
+    "reference_email": {
+      "subject": "Request for proposal: managed cloud backup (50TB)",
+      "body": "Dear Mr. Okafor,\n\nWe are evaluating providers for our managed cloud backup needs and would like to request a detailed proposal for your service.\n\nSpecifically, we would appreciate pricing for 50TB of storage with daily backups, along with your SOC 2 Type II compliance documentation, which is a requirement for our procurement process.\n\nAs our decision deadline is the end of this month, we would be grateful to receive the materials at your earliest convenience.\n\nThank you for your time and assistance.\n\nKind regards,\nPriya Menon\nProcurement, Northwind Ltd."
+    }
+  },
+  {
+    "id": 3,
+    "intent": "Apologize to a customer for a shipping delay and offer compensation",
+    "key_facts": [
+      "Order #58213 was delayed by five days due to a warehouse issue",
+      "The order shipped today and will arrive Friday",
+      "Offering a 15% discount on the next order as an apology",
+      "Customer can reply directly for any further help"
+    ],
+    "tone": "empathetic and apologetic",
+    "reference_email": {
+      "subject": "Apologies for the delay on order #58213",
+      "body": "Hi Marcus,\n\nI'm truly sorry for the delay with your order #58213. A warehouse issue on our end held it up by five days, and I completely understand how frustrating that is when you're expecting something on time.\n\nThe good news is that your order shipped today and is now on track to arrive this Friday. As an apology for the inconvenience, I'd like to offer you 15% off your next order.\n\nIf there's anything else I can do to help, please just reply to this email — I'm happy to assist.\n\nWith sincere apologies,\nElena\nCustomer Care"
+    }
+  },
+  {
+    "id": 4,
+    "intent": "Invite team members to a project kickoff meeting",
+    "key_facts": [
+      "Kickoff for the Project Helios website redesign",
+      "Meeting is Monday, 10:00-11:00am in Conference Room B",
+      "Attendees should review the design brief beforehand",
+      "Lunch will be provided afterward"
+    ],
+    "tone": "casual and friendly",
+    "reference_email": {
+      "subject": "Project Helios kickoff — Monday 10am 🚀",
+      "body": "Hey team,\n\nWe're officially kicking off the Project Helios website redesign and I'd love for you all to be there!\n\nLet's meet Monday from 10:00 to 11:00am in Conference Room B. Before then, please take a few minutes to look over the design brief so we can hit the ground running.\n\nAnd good news — lunch is on us right after, so stick around.\n\nSee you Monday!\nJordan"
+    }
+  },
+  {
+    "id": 5,
+    "intent": "Urgently notify stakeholders of a production outage and next update time",
+    "key_facts": [
+      "The payments API has been down since 9:15am due to a database failover",
+      "Engineering is actively working on a fix",
+      "No customer payment data has been lost",
+      "Next status update will be sent within 30 minutes"
+    ],
+    "tone": "urgent but reassuring",
+    "reference_email": {
+      "subject": "[URGENT] Payments API outage — investigation in progress",
+      "body": "Hi all,\n\nWe are currently experiencing an outage of the payments API, down since 9:15am following a database failover. Our engineering team is actively working on a fix and treating this as our top priority.\n\nImportantly, no customer payment data has been lost — this is a service availability issue only.\n\nWe will send the next status update within 30 minutes, or sooner if the service is restored. Thank you for your patience while we resolve this.\n\nRegards,\nThe Reliability Team"
+    }
+  },
+  {
+    "id": 6,
+    "intent": "Reach out cold to a potential partner to explore collaboration",
+    "key_facts": [
+      "Our company builds AI tools for independent bookstores",
+      "We admired their recent campaign supporting local authors",
+      "We see potential to co-promote a shop-local reading program",
+      "Would like to schedule a 20-minute intro call next week"
+    ],
+    "tone": "professional and personable",
+    "reference_email": {
+      "subject": "Idea for a shop-local reading program",
+      "body": "Hi Naomi,\n\nI'm reaching out because I've been following your recent campaign supporting local authors, and it really resonated with us — it's exactly the kind of community-first thinking we admire.\n\nMy company builds AI tools for independent bookstores, and I think there's a natural fit between our work and yours. I'd love to explore whether we could co-promote a shop-local reading program that brings even more attention to local writers and the stores that champion them.\n\nWould you be open to a quick 20-minute intro call next week? I'd be glad to work around your schedule.\n\nWarm regards,\nTom Alvarez"
+    }
+  },
+  {
+    "id": 7,
+    "intent": "Decline a meeting request politely and suggest an alternative",
+    "key_facts": [
+      "Cannot attend the proposed Wednesday workshop due to a scheduling conflict",
+      "Still very interested in the topic of supply chain automation",
+      "Available the following Tuesday or Wednesday afternoon",
+      "Happy to receive any materials shared at the workshop"
+    ],
+    "tone": "polite and professional",
+    "reference_email": {
+      "subject": "Re: Supply chain automation workshop",
+      "body": "Hi Rebecca,\n\nThank you so much for the invitation to Wednesday's supply chain automation workshop. Unfortunately, I have a scheduling conflict and won't be able to join this time, though the topic is one I'm genuinely interested in.\n\nWould it be possible to connect the following week instead? I'm free Tuesday or Wednesday afternoon and would welcome the chance to discuss it properly.\n\nIn the meantime, if any materials are shared at the workshop, I'd be grateful if you could pass them along.\n\nThanks again, and apologies for the conflict.\n\nBest,\nDavid"
+    }
+  },
+  {
+    "id": 8,
+    "intent": "Thank a mentor and share a career update",
+    "key_facts": [
+      "Accepted a senior product manager role at Brightwave starting in March",
+      "Their advice on storytelling in interviews made a real difference",
+      "Would like to stay in touch and treat them to coffee",
+      "Genuinely grateful for their support over the past year"
+    ],
+    "tone": "sincere and warm",
+    "reference_email": {
+      "subject": "A thank you — and some exciting news",
+      "body": "Hi Catherine,\n\nI wanted to share some news and, more importantly, say thank you. I've accepted a senior product manager role at Brightwave, starting in March, and I couldn't be more excited.\n\nYour advice on weaving storytelling into my interviews genuinely made the difference — I went in far more confident and it showed. I'm so grateful for the time and support you've given me over the past year.\n\nI'd love to stay in touch, and the next coffee is on me. Are you free sometime in the coming weeks?\n\nWith heartfelt thanks,\nAisha"
+    }
+  },
+  {
+    "id": 9,
+    "intent": "Remind a client of an overdue invoice firmly but courteously",
+    "key_facts": [
+      "Invoice #2049 for $3,200 was due on the 1st and is now two weeks overdue",
+      "Payment can be made by bank transfer or the online portal",
+      "A late fee of 2% will apply after the 30th",
+      "Happy to discuss a payment plan if needed"
+    ],
+    "tone": "firm but courteous",
+    "reference_email": {
+      "subject": "Reminder: Invoice #2049 now overdue",
+      "body": "Dear Mr. Thompson,\n\nI hope you're well. This is a friendly reminder that invoice #2049 for $3,200, due on the 1st, is now two weeks overdue.\n\nPayment can be made by bank transfer or through our online portal at your convenience. Please note that a late fee of 2% will apply to balances unpaid after the 30th.\n\nIf you're experiencing any difficulty, we'd be glad to discuss a payment plan that works for you — just let me know.\n\nThank you for your prompt attention to this matter.\n\nBest regards,\nLinda Park\nAccounts Receivable"
+    }
+  },
+  {
+    "id": 10,
+    "intent": "Announce a new product feature to existing users",
+    "key_facts": [
+      "Launching dark mode across web and mobile apps starting today",
+      "Users can enable it in Settings under Appearance",
+      "Built in response to the most-requested feature on our roadmap",
+      "Feedback can be shared through the in-app feedback button"
+    ],
+    "tone": "upbeat and concise",
+    "reference_email": {
+      "subject": "Dark mode is here 🌙",
+      "body": "Hi there,\n\nYou asked, and we listened — dark mode is now live across both our web and mobile apps, starting today!\n\nIt was the most-requested feature on our roadmap, so we're thrilled to finally hand it over to you. To turn it on, just head to Settings → Appearance and pick your look.\n\nGive it a try and let us know what you think using the in-app feedback button. We'd love to hear from you.\n\nEnjoy,\nThe Product Team"
+    }
+  }
+]

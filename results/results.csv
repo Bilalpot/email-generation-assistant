@@ -1,0 +1,21 @@
+scenario_id,intent,tone,approach,fact_coverage,tone_accuracy,conciseness_fluency,composite
+1,Follow up after a sales meeting and propose next steps,professional and warm,Opus 4.8 (advanced),100.0,93.0,86.4,93.1
+1,Follow up after a sales meeting and propose next steps,professional and warm,Haiku 4.5 (advanced),100.0,93.0,85.7,92.9
+2,Request detailed proposal information from a vendor,formal,Opus 4.8 (advanced),100.0,97.0,98.0,98.3
+2,Request detailed proposal information from a vendor,formal,Haiku 4.5 (advanced),100.0,93.0,94.1,95.7
+3,Apologize to a customer for a shipping delay and offer compensation,empathetic and apologetic,Opus 4.8 (advanced),100.0,95.0,97.5,97.5
+3,Apologize to a customer for a shipping delay and offer compensation,empathetic and apologetic,Haiku 4.5 (advanced),100.0,90.0,97.5,95.8
+4,Invite team members to a project kickoff meeting,casual and friendly,Opus 4.8 (advanced),100.0,95.0,96.5,97.2
+4,Invite team members to a project kickoff meeting,casual and friendly,Haiku 4.5 (advanced),100.0,92.0,95.0,95.7
+5,Urgently notify stakeholders of a production outage and next update time,urgent but reassuring,Opus 4.8 (advanced),100.0,93.0,97.5,96.8
+5,Urgently notify stakeholders of a production outage and next update time,urgent but reassuring,Haiku 4.5 (advanced),100.0,88.0,96.5,94.8
+6,Reach out cold to a potential partner to explore collaboration,professional and personable,Opus 4.8 (advanced),90.0,87.0,94.9,90.6
+6,Reach out cold to a potential partner to explore collaboration,professional and personable,Haiku 4.5 (advanced),100.0,90.0,95.0,95.0
+7,Decline a meeting request politely and suggest an alternative,polite and professional,Opus 4.8 (advanced),100.0,93.0,97.5,96.8
+7,Decline a meeting request politely and suggest an alternative,polite and professional,Haiku 4.5 (advanced),100.0,95.0,93.8,96.3
+8,Thank a mentor and share a career update,sincere and warm,Opus 4.8 (advanced),100.0,95.0,82.1,92.4
+8,Thank a mentor and share a career update,sincere and warm,Haiku 4.5 (advanced),100.0,95.0,73.1,89.4
+9,Remind a client of an overdue invoice firmly but courteously,firm but courteous,Opus 4.8 (advanced),100.0,92.0,97.0,96.3
+9,Remind a client of an overdue invoice firmly but courteously,firm but courteous,Haiku 4.5 (advanced),100.0,93.0,85.6,92.9
+10,Announce a new product feature to existing users,upbeat and concise,Opus 4.8 (advanced),100.0,92.0,97.5,96.5
+10,Announce a new product feature to existing users,upbeat and concise,Haiku 4.5 (advanced),100.0,88.0,96.5,94.8

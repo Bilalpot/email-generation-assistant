@@ -1,0 +1,26 @@
+{
+  "fact_coverage": {
+    "name": "Fact Coverage (Fact Recall)",
+    "focus": "Fact Recall / Specificity",
+    "technique": "LLM-as-judge",
+    "range": "0-100 (higher is better)",
+    "definition": "Percentage of the user's required key facts that the email faithfully and accurately includes, minus a penalty for invented facts.",
+    "logic": "An LLM judge marks each required fact covered/not covered (meaning-based, not exact-match). Base score = 100 * covered / total. Each hallucinated (invented) checkable claim subtracts 10 points. Clamped to [0, 100]."
+  },
+  "tone_accuracy": {
+    "name": "Tone Accuracy",
+    "focus": "Tone Accuracy",
+    "technique": "LLM-as-judge",
+    "range": "0-100 (higher is better)",
+    "definition": "How closely the email's register, warmth, and formality match the explicitly requested tone.",
+    "logic": "An LLM judge scores tone alignment against a fixed rubric (90-100 spot-on; 70-89 minor drift; 40-69 partially off; 0-39 wrong tone), judging tone only. Score used directly."
+  },
+  "conciseness_fluency": {
+    "name": "Conciseness & Fluency",
+    "focus": "Conciseness + Grammar/Fluency",
+    "technique": "Hybrid (Python heuristics + LLM-as-judge)",
+    "range": "0-100 (higher is better)",
+    "definition": "Whether the email is tight and well written: length efficiency vs the human reference, sentence-level readability, and grammatical fluency.",
+    "logic": "final = 0.5*automated + 0.5*fluency. automated = 0.6*conciseness + 0.4*readability. Conciseness (Python) rewards staying within ~10% of the reference word count and penalises verbosity and being far too short. Readability (Python) scores average words-per-sentence, with 12-20 wps as ideal. Fluency (LLM judge) rates grammar, flow, and polish 0-100."
+  }
+}
